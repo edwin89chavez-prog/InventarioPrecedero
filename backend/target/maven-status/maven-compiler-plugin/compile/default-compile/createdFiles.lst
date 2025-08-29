@@ -1,0 +1,12 @@
+com\example\inventario\model\Producto.class
+com\example\inventario\dto\SalidaDTO.class
+com\example\inventario\repository\ProductoRepositorio.class
+com\example\inventario\dto\EntradaDTO.class
+com\example\inventario\model\SalidaInventario.class
+com\example\inventario\repository\SalidaInventarioRepositorio.class
+com\example\inventario\InventarioApplication.class
+com\example\inventario\controller\InventarioControlador.class
+com\example\inventario\dto\ProductoEstadoDTO.class
+com\example\inventario\model\EntradaInventario.class
+com\example\inventario\service\InventarioServicio.class
+com\example\inventario\repository\EntradaInventarioRepositorio.class

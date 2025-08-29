@@ -1,0 +1,12 @@
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\controller\InventarioControlador.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\dto\EntradaDTO.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\dto\ProductoEstadoDTO.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\dto\SalidaDTO.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\InventarioApplication.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\model\EntradaInventario.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\model\Producto.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\model\SalidaInventario.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\repository\EntradaInventarioRepositorio.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\repository\ProductoRepositorio.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\repository\SalidaInventarioRepositorio.java
+C:\Users\EDWIN CHAVEZ\inventory-app\backend\src\main\java\com\example\inventario\service\InventarioServicio.java
